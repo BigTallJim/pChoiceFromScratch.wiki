@@ -11,6 +11,7 @@ Because Owen told us to, we are creating an app from scratch, we plan to start w
 ```
 This means that jest will be run when we type YARN TEST into the console.  Anything in scripts creates commands which can be run, the "test" bit is what you choose 
 1. We created a sum.test.js file with a simple test in it, to prove the JEST framework is working.  Note the file has to be called   xxxx.test.js or JEST won't find it.
+1. We decided that we wanted our code to use import and export rather than require, as this is the ES6 recommended way.  this broke our tests straight away, as import and export are not supported by node.  To fix this, we needed to install Babel, so ran 'YARN add --dev babel-cli' and 'YARN add --dev babel-preset-env', again both are dev dependencies (as we only need it in our tests for now, this might change).  This fixed the testing problem... ie 'YARN TEST' now works. 
 
 ```
 const sum = require('./sum');
