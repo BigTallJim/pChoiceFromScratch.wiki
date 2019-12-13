@@ -34,6 +34,21 @@ You can also create a folder called "__tests__" and JEST will run all the tests 
 1. We then ran "jest --init" to set up our project to use Jest for testing.
 1. We followed the instructions on the Jest setup website, and installed "yarn add --dev babel-jest @babel/core @babel/preset-env"
 
+Simple Testing
+We wrote a simple Yarn test
 
+```
+const fs = require('fs');
+const path = require('path');
+const html = fs.readFileSync(path.resolve(__dirname, '../location.html'), 'utf8');
+
+test('title of component is Location', () => {
+    expect(html).toContain("Location");
+});
+```
+If failed, and a little google search found out that we needed to update .babelrc to the following
+```
+"presets": ["@babel/preset-env"]
+```
 
 
