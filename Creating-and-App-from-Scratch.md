@@ -29,5 +29,10 @@ You can also create a folder called "__tests__" and JEST will run all the tests 
 }
 ```
 
+1. Using this page for reference - "https://jestjs.io/docs/en/getting-started" we have run the "yarn global add jest" because we would like to run Jest commands such as init directly from the terminal.
+
+1. We then ran "jest --init" to set up our project to use Jest for testing.
+
+
 
 
